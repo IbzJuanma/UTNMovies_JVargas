@@ -8,7 +8,7 @@ export const fetchPopularMovies = async () => {
     const data = await response.json();
     return data.results;
   } catch (error) {
-    console.error('Error fetching movies:', error);
+    console.error('Error al buscar pelis:', error);
     return [];
   }
 };
@@ -19,7 +19,7 @@ export const fetchGenres = async () => {
     const data = await response.json();
     return data.genres;
   } catch (error) {
-    console.error('Error fetching genres:', error);
+    console.error('Error al buscar generes:', error);
     return [];
   }
 };

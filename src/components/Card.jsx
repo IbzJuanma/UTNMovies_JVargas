@@ -26,10 +26,10 @@ const Card = ({ movie, genres }) => {
           {movie.title}
         </h3>
         <p className="text-gray-600 text-sm mb-2">
-          <span className="font-semibold">Fecha:</span> {new Date(movie.release_date).toLocaleDateString('es-ES')}
+          <span className="font-semibold">Fechovich:</span> {new Date(movie.release_date).toLocaleDateString('es-ES')}
         </p>
         <p className="text-gray-600 text-sm mb-3">
-          <span className="font-semibold">Géneros:</span> {getGenreNames(movie.genre_ids)}
+          <span className="font-semibold">Generos:</span> {getGenreNames(movie.genre_ids)}
         </p>
         <p className="text-gray-700 text-sm line-clamp-3">
           {movie.overview}

@@ -22,7 +22,7 @@ const App = () => {
         setGenres(genresData);
         setError(null);
       } catch (err) {
-        setError('Error loading data. Please check your API key.');
+        setError('Error al cargar los datovichs, fijate la key papi');
         console.error(err);
       } finally {
         setLoading(false);
